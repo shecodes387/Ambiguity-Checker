@@ -118,7 +118,8 @@ It provides a practical understanding of how linguistic ambiguity can be identif
 **Nida Eman**
 
 BS Computer Science
-University of Mianwali, Pakistan
+
+University of Mianwali
 
 ---
 
