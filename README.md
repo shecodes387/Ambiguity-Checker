@@ -115,7 +115,7 @@ It provides a practical understanding of how linguistic ambiguity can be identif
 
 ## 👩‍💻 Author
 
-Nida Eman
+**Nida Eman**
 
 BS Computer Science
 University of Mianwali, Pakistan
